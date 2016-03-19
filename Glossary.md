@@ -1,9 +1,9 @@
-Google Projection
+- Google Projection
 
-QuadKey
+- QuadKey
 
-Slippy Map Widget
+- Slippy Map Widget
 
-Tile
+- Tile
 
-ViewPort
+- ViewPort
