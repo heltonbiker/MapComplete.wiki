@@ -2,4 +2,46 @@
     - Support for road networks
     - No artificial limits
         - As many layers, segments, points, files, etc. your computer can handle
+    - Interactive map
+        - Geometry manipulation with mouse
+            - Toggling editability ("locking" of) elements
+            - Split and Merge paradigm, applied to:
+                - Files
+                - Layers
+                - Groups
+                - Polylines
+            - Snap to Point (while drawing)
+            - Auto-Move while editing
+                - Relocate viewport when mouse hits edge
+                - Recenter after click
+    - Styling of drawing elements
+        - Cascading (priority) styles, similar to CSS
+        - Quantitative (value-based) styles
+            - Colormaps
+            - Thickness
+            - Radius-size
+            - Opacity
+        - Separate content and presentation
+        - Tagging
+    - [SlippyMap] layer composition
+        - Slpha blending
+    - Scene Graph Model
+        - Similar to Google Earth panel
+        - Good support from KML file format
+        - Elements can be moved between layers
+        - Elements can be edited by editing text
+    - Elevation
+        - DEM
+        - Elevation apis
+        - Polyline elevation calculated from dem ("snap to terrain")
+    - Commanding and Undoing
+    - Integration with online map services and data
 
+- Libraries
+    - Road Network (cyclic directed graph)
+    - Interactive editing (drag and drop, hit-testing)
+    - KML
+        - Object model
+        - File IO
+    - Slippy Map Widget
+    - Model/Tree View Widget
