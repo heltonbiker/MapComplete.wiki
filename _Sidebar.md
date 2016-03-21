@@ -1,4 +1,4 @@
 Sample custom sidebar test:
 
-- [Page 1](Home) 
+- [[Home]]
 - Page 2
