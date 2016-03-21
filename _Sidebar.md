@@ -1,1 +1,4 @@
-Sample custom sidebar test
+Sample custom sidebar test:
+
+- Page 1
+- Page 2
