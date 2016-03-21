@@ -1,4 +1,5 @@
 Sample custom sidebar test:
 
 - [[Home]]
-- Page 2
+- [[Development Map]]
+- [[Architectural Choices]]
