@@ -1,6 +1,6 @@
 Sample custom sidebar test:
 
 - [[Home]]
+- [[Project Values]]
 - [[Development Map]]
 - [[Architectural Choices]]
-- [[Project Values]]
