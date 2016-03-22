@@ -4,5 +4,3 @@ Sample custom sidebar test:
 - [[Project Values]]
 - [[Development Map]]
 - [[Architectural Choices]]
-- [[Placeholder Link]]
-- [Google](www.google.com.br)
